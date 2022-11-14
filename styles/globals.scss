@@ -2,16 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-@import "./button.scss";
-
-@layer components {
+@layer base {
   body {
     @apply bg-gray-400;
   }
-  .text {
-    @apply text-primary-light;
-    span {
-      @apply text-blue-300;
-    }
-  }
+}
+@layer components {
+  @import "./ui_components/typography";
+  @import "./ui_components/_hamburger";
+  @import "./ui_components/_button";
 }

@@ -1,16 +1,22 @@
-import React from "react";
+import React, { useState } from "react";
 import { IHamburger } from "./_interface";
 
 function Hamburger(props: IHamburger): JSX.Element {
   const {} = props;
+  const [isClicked, setIsClicked] = useState<boolean>(false);
+
+  const handleClick = () => {
+    setIsClicked((prev) => !prev);
+  };
   return (
-    <div>
-      <button className="hamburger">
-        <div className=" flex flex-col w-5  ">
-          <span>1</span>
-          <span>2</span>
-          <span>3</span>
-        </div>
+    <div className="">
+      <button
+        className={`hamburger ${isClicked ? "openHamburger" : ""}`}
+        onClick={handleClick}
+      >
+        <div />
+        <div />
+        <div />
       </button>
     </div>
   );

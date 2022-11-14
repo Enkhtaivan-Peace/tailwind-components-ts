@@ -6,7 +6,7 @@ import { useWindowSize } from "usehooks-ts";
 function Header(props: IHeader): JSX.Element {
   const { width } = useWindowSize();
   return (
-    <div className=" flex flex-row">
+    <div className=" flex  justify-between items-center p-4 bg-slate-200">
       <Icon />
       <Hamburger />
     </div>
