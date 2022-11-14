@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./button.scss";
+
+@layer components {
+  body {
+    @apply bg-gray-400;
+  }
+  .text {
+    @apply text-primary-light;
+    span {
+      @apply text-blue-300;
+    }
+  }
+}
