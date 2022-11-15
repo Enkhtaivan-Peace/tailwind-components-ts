@@ -2,7 +2,7 @@ import React from "react";
 import { IMobileMenu } from "./_interface";
 import { useAppSelector } from "redux/hooks";
 import { selectSidebarStore } from "redux/sidebar/sidebarSlice";
-import Link from "next/link";
+import MobileMenuLink from "./MobileMenuLink";
 
 function MobileMenu(props: IMobileMenu): JSX.Element {
   const { isSidebarOpen } = useAppSelector(selectSidebarStore);
@@ -10,11 +10,12 @@ function MobileMenu(props: IMobileMenu): JSX.Element {
   return (
     <div className={`mobileMenu ${isSidebarOpen ? "openMobileMenu" : ""}`}>
       <div className="mobileLinks">
-        <Link href="/">home</Link>
-        <Link href="/profile">profile</Link>
-        <Link href="/product">product</Link>
-        <Link href="/contact">contact</Link>
-        <Link href="/bla">bla bla</Link>
+        <MobileMenuLink text="home" href="/" />
+        <MobileMenuLink text="menu 1" href="menu1" />
+        <MobileMenuLink text="menu 2" href="menu2" />
+        <MobileMenuLink text="menu 3" href="menu3" />
+        <MobileMenuLink text="menu 4" href="menu4" />
+        <MobileMenuLink text="menu 5" href="menu5" />
       </div>
     </div>
   );

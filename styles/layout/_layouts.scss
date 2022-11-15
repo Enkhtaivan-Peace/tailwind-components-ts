@@ -24,6 +24,9 @@
 .mobileLinks {
   @apply absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] flex flex-col -mt-10;
 }
+.mobilemenuBtn {
+  @apply text-left;
+}
 
 /***sidebar***/
 .sidebar {
