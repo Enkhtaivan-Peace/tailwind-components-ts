@@ -7,9 +7,12 @@ function MenuItem(props: IMenuItem): JSX.Element {
   const router = useRouter();
 
   return (
-    <button className={`menuItem ${router.asPath === href ? "active" : ""}`}>
-      <Link href={href}>{text}</Link>
-    </button>
+    <Link
+      href={href}
+      className={`menuItem ${router.asPath === href ? "active" : ""}`}
+    >
+      {text}
+    </Link>
   );
 }
 

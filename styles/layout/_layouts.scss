@@ -1,8 +1,9 @@
 /*** layout globals ***/
 .header,
 .mobileMenu,
+.sidebar,
 .main {
-  @apply p-4 transition;
+  @apply p-4 transition bg-zinc-200;
 }
 /*** main container ***/
 .appContainer {
@@ -10,7 +11,7 @@
 }
 /***header***/
 .header {
-  @apply flex justify-between items-center bg-slate-200;
+  @apply flex justify-between items-center;
 }
 
 /***mobileMenu***/
@@ -29,10 +30,13 @@
 
 /***sidebar***/
 .sidebar {
-  @apply py-4 absolute top-[72px] opacity-0 -translate-x-72  bg-zinc-400 z-10 transition sm:top-14 sm:left-0 sm:w-52 sm:h-screen sm:opacity-100 sm:translate-x-0;
+  @apply absolute top-[72px] opacity-0 -translate-x-72   z-10 transition sm:top-16 sm:left-0 sm:w-52 sm:h-screen sm:opacity-100 sm:translate-x-0 sm:p-0;
 }
 /***main***/
 .main {
-  @apply h-screen  bg-neutral-400 sm:ml-52;
+  @apply h-screen overflow-y-scroll sm:ml-[216px] pb-20 sm:mt-2;
 }
 /***footer***/
+.footer {
+  @apply absolute bottom-0 left-0 z-50;
+}

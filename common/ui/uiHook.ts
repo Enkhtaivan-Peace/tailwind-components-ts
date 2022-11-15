@@ -1,13 +1,13 @@
 import React, { useEffect } from "react";
 import { useDispatch } from "react-redux";
-import { useLocation } from "react-router-dom";
+import { useRouter } from "next/router";
 import { IUIaction, UiType } from "./_interfaces";
 import { IUIActionValue, useSelectorEq } from "./utils";
 import { rdxTotalSetUi } from "./uiStore";
 import { getInit, resetInit, addUi, getUi, resetUi } from "./utils";
 
 export const useInitUi = () => {
-  const location = useLocation();
+  const router = useRouter();
   const dispatch = useDispatch();
   useEffect(() => {
     const init = getInit();
@@ -16,7 +16,7 @@ export const useInitUi = () => {
       resetInit();
     }
     return () => {};
-  }, [location]);
+  }, [router.pathname]);
 };
 
 export const useUiAction = (namespace?: string) => {

@@ -1,15 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@import "./common";
 @import "./layout/layouts";
 
-.active {
-  @apply bg-zinc-200;
-}
-
 @layer base {
-  body {
-    @apply bg-gray-400;
+  .active {
+    @apply bg-zinc-400;
   }
 }
 @layer components {

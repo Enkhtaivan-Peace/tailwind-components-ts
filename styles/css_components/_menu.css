@@ -2,5 +2,5 @@
   @apply flex flex-col;
 }
 .menuItem {
-  @apply p-2 capitalize text-left;
+  @apply w-full p-2 capitalize text-left;
 }
