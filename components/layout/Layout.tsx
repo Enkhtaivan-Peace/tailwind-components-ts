@@ -6,6 +6,7 @@ import Sidebar from "./sidebar/Sidebar";
 import MobileMenu from "./mobileMenu/MobileMenu";
 import Head from "./head/NextHead";
 import Main from "./main/Main";
+
 function Layout(props: ILayout): JSX.Element {
   const { children } = props;
 

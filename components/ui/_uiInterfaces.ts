@@ -1,3 +1,8 @@
+import React from "react";
+
+/**
+ * @createdBy Phill Anderson 2022/11/15
+ */
 export interface ISize {
   xs?: boolean;
   sm?: boolean;
@@ -32,4 +37,12 @@ export interface IFontWeight {
   semiBold?: boolean;
   bold?: boolean;
   extraBold?: boolean;
+}
+
+export interface IBorder {
+  rounded?: boolean;
+  bordered?: boolean;
+}
+export interface IChildren {
+  children?: JSX.Element[] | JSX.Element | React.ReactNode | string;
 }

@@ -4,6 +4,9 @@ import Icon from "components/ui/icon/Icon";
 import { IHeader } from "./_interface";
 import { useAppDispatch } from "redux/hooks";
 import { toggleSidebar } from "redux/sidebar/sidebarSlice";
+/**
+ * @createdBy Phill Anderson 2022/11/15
+ */
 function Header(props: IHeader): JSX.Element {
   const dispatch = useAppDispatch();
   const handleClick = () => {

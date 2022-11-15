@@ -13,6 +13,7 @@ const TypographyPage: NextPage = () => {
       <Title text="lg title" lg />
       <Title text="xl title" xl />
       <Title text="xxl title" xxl />
+      <Title text="custom font size title" fontSize={30} />
       <hr className="my-10" />
       <Title text="Title font weights: " xxl bold />
 
@@ -26,13 +27,14 @@ const TypographyPage: NextPage = () => {
       <Title text="extraBold title" extraBold />
       <hr className="my-10" />
       <Title text="Title colors: " xxl bold />
-      <Title text="extraBold title" primary />
-      <Title text="extraBold title" secondary />
-      <Title text="extraBold title" warning />
-      <Title text="extraBold title" info />
-      <Title text="extraBold title" danger />
-      <Title text="extraBold title" bright />
-      <Title text="extraBold title" disabled />
+      <Title text="primary title" primary />
+      <Title text="secondary title" secondary />
+      <Title text="warning title" warning />
+      <Title text="info title" info />
+      <Title text="danger title" danger />
+      <Title text="bright title" bright />
+      <Title text="disabled title" disabled />
+      <Title text="none color title" />
 
       <hr className="my-10" />
       <Title text="Title freestyle usage: " xxl bold />
