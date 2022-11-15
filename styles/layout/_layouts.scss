@@ -1,7 +1,6 @@
 /*** layout globals ***/
 .header,
 .mobileMenu,
-.sidebar,
 .main {
   @apply p-4 transition;
 }
@@ -30,7 +29,7 @@
 
 /***sidebar***/
 .sidebar {
-  @apply absolute top-[72px] opacity-0 -translate-x-72  bg-zinc-400 z-10 transition sm:top-14 sm:left-0 sm:w-52 sm:h-screen sm:opacity-100 sm:translate-x-0;
+  @apply py-4 absolute top-[72px] opacity-0 -translate-x-72  bg-zinc-400 z-10 transition sm:top-14 sm:left-0 sm:w-52 sm:h-screen sm:opacity-100 sm:translate-x-0;
 }
 /***main***/
 .main {

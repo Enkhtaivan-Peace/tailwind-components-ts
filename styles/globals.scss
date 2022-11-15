@@ -3,6 +3,10 @@
 @tailwind utilities;
 @import "./layout/layouts";
 
+.active {
+  @apply bg-zinc-200;
+}
+
 @layer base {
   body {
     @apply bg-gray-400;
@@ -12,4 +16,5 @@
   @import "./css_components/typography";
   @import "./css_components/_hamburger";
   @import "./css_components/_button";
+  @import "./css_components/_menu";
 }
