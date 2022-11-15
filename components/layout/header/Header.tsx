@@ -1,15 +1,19 @@
+import React from "react";
 import Hamburger from "components/ui/hamburger/Hamburger";
 import Icon from "components/ui/icon/Icon";
-import React from "react";
 import { IHeader } from "./_interface";
-import { useWindowSize } from "usehooks-ts";
+import { useAppDispatch } from "redux/hooks";
+import { toggleSidebar } from "redux/sidebar/sidebarSlice";
 function Header(props: IHeader): JSX.Element {
-  const { width } = useWindowSize();
+  const dispatch = useAppDispatch();
+  const handleClick = () => {
+    dispatch(toggleSidebar({}));
+  };
   return (
-    <div className=" flex  justify-between items-center p-4 bg-slate-200">
+    <header className=" header">
       <Icon />
-      <Hamburger />
-    </div>
+      <Hamburger onClick={handleClick} />
+    </header>
   );
 }
 

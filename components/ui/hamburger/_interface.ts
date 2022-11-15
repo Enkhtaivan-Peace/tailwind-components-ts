@@ -1,1 +1,3 @@
-export interface IHamburger {}
+export interface IHamburger {
+  onClick: () => void;
+}

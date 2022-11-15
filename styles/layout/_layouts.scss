@@ -1,0 +1,36 @@
+/*** layout globals ***/
+.header,
+.mobileMenu,
+.sidebar,
+.main {
+  @apply p-4 transition;
+}
+/*** main container ***/
+.appContainer {
+  @apply flex  flex-col w-full relative;
+}
+/***header***/
+.header {
+  @apply flex justify-between items-center bg-slate-200;
+}
+
+/***mobileMenu***/
+.mobileMenu {
+  @apply absolute top-0 -translate-x-[100%] w-full min-h-screen h-full bg-red-100 z-40 sm:hidden;
+}
+.openMobileMenu {
+  @apply translate-x-0 transition;
+}
+.mobileLinks {
+  @apply absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] flex flex-col -mt-10;
+}
+
+/***sidebar***/
+.sidebar {
+  @apply absolute top-[72px] opacity-0 -translate-x-72  bg-zinc-400 z-10 transition sm:top-14 sm:left-0 sm:w-52 sm:h-screen sm:opacity-100 sm:translate-x-0;
+}
+/***main***/
+.main {
+  @apply h-screen  bg-neutral-400 sm:ml-52;
+}
+/***footer***/

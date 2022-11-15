@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@import "./layout/layouts";
 
 @layer base {
   body {
@@ -8,7 +9,7 @@
   }
 }
 @layer components {
-  @import "./ui_components/typography";
-  @import "./ui_components/_hamburger";
-  @import "./ui_components/_button";
+  @import "./css_components/typography";
+  @import "./css_components/_hamburger";
+  @import "./css_components/_button";
 }
