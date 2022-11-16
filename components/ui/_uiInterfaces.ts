@@ -46,3 +46,8 @@ export interface IBorder {
 export interface IChildren {
   children?: JSX.Element[] | JSX.Element | React.ReactNode | string;
 }
+
+export interface IBackground {
+  bgColor?: string;
+  bgImage?: string;
+}

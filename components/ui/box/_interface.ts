@@ -1,5 +1,5 @@
-import { IChildren } from "../_uiInterfaces";
+import { IBackground, IChildren } from "../_uiInterfaces";
 
-export interface IBox extends IChildren {
+export interface IBox extends IChildren, IBackground {
   shadow?: boolean;
 }
