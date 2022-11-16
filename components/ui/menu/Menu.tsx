@@ -14,6 +14,9 @@ function Menu(props: IMenu): JSX.Element {
       <MenuItem text="button" href="/buttonPage" />
       <MenuItem text="grid" href="/gridPage" />
       <MenuItem text="box" href="/boxPage" />
+      <MenuItem text="image" href="/imgPage" />
+      <MenuItem text="loader" href="/loaderPage" />
+      <MenuItem text="formElements" href="/formElementsPage" />
     </nav>
   );
 }
