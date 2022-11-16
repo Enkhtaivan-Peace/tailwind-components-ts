@@ -5,7 +5,16 @@ import InputUI from "components/ui/input/InputUI";
 import { Text, Title } from "components/ui/typography/Typography";
 import { NextPage } from "next";
 import React from "react";
-import { AiFillMail } from "react-icons/ai";
+import { AiFillMail, AiOutlineSearch } from "react-icons/ai";
+
+function IconDiv(props: any): JSX.Element {
+  return (
+    <div className=" flex items-center rounded-sm justify-center bg-slate-300 w-10 h-10">
+      {props.icon}
+    </div>
+  );
+}
+
 const FormElementsPage: NextPage = () => {
   return (
     <Flex column gap={5}>
@@ -26,7 +35,7 @@ const FormElementsPage: NextPage = () => {
       <Title text="Input with Icons :" bold warning />
       <IconInputUI
         inputname="primaryIconInput"
-        icon={<AiFillMail />}
+        icon={<IconDiv icon={<AiFillMail />} />}
         end
         primary
         placeholder="end position icon input"
@@ -37,7 +46,12 @@ const FormElementsPage: NextPage = () => {
         secondary
         placeholder="default position icon input"
       />
-      <IconInputUI inputname="infoIconInput" icon={<AiFillMail />} info />
+      <IconInputUI
+        inputname="infoIconInput"
+        icon={<IconDiv icon={<AiOutlineSearch />} />}
+        info
+        end
+      />
       <IconInputUI inputname="warningIconInput" icon={<AiFillMail />} warning />
     </Flex>
   );

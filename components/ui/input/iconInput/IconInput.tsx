@@ -1,6 +1,7 @@
 import React, { forwardRef, useState, useCallback } from "react";
 import { IIconInput } from "../_interface";
-import { checkInputProps, checkDivFocusBorderColor } from "../_helpers";
+import { checkInputProps } from "../_helpers";
+import { checkDivFocusBorderColor, checkIconInputProps } from "./_helpers";
 function IconInput(
   props: IIconInput,
   ref: React.ForwardedRef<HTMLInputElement>
@@ -18,9 +19,9 @@ function IconInput(
 
   return (
     <div
-      className={`iconInput ${end ? "flex-row-reverse" : ""} ${checkInputProps(
-        props
-      )} ${checkDivFocusBorderColor(props, isClicked)}`}
+      className={`iconInput ${
+        end ? "flex-row-reverse" : ""
+      } ${checkIconInputProps(props, isClicked)} `}
       onFocus={handleFocus}
       onBlur={handleBlur}
     >
