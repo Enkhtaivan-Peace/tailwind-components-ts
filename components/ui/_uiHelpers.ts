@@ -45,18 +45,14 @@ export function checkColor(props: any): string | void {
   else return;
 }
 
-export function checkTypographyProps(props: any): any {
-  const fontSize = checkFontSize(props);
-  const fontWeight = checkFontWeight(props);
-  const fontItalic = checkItalic(props);
-  const fontCustomSize = checkCustomFontSize(props);
-  const fontColor = checkColor(props);
-  const classes = [
-    fontSize,
-    fontWeight,
-    fontItalic,
-    fontCustomSize,
-    fontColor,
-  ].join(" ");
-  return classes;
+export function checkBackgroundColor(props: any): string | void {
+  if (props.primary) return "bg-primary";
+  else if (props.secondary) return "bg-secondary";
+  else if (props.warning) return "bg-warning";
+  else if (props.danger) return "bg-danger";
+  else if (props.info) return "bg-info";
+  else if (props.success) return "bg-success";
+  else if (props.bright) return "bg-bright";
+  else if (props.disabled) return "bg-disabled";
+  else return;
 }

@@ -1,5 +1,4 @@
 import Box from "components/ui/box/Box";
-import Grid from "components/ui/grid/Grid";
 import {
   BarSpinner,
   BeatSpinner,
@@ -24,7 +23,7 @@ import {
   SkewSpinner,
   SquareSpinner,
   SyncSpinner,
-} from "components/ui/spinners/Loaders";
+} from "components/ui/spinners/Spinners";
 import { Title } from "components/ui/typography/Typography";
 import { NextPage } from "next";
 import React from "react";

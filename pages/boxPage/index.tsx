@@ -1,10 +1,11 @@
 import Box from "components/ui/box/Box";
+import Flex from "components/ui/flex/Flex";
 import { NextPage } from "next";
 import React from "react";
 
 const BoxPage: NextPage = () => {
   return (
-    <div>
+    <Flex column gap={2}>
       <Box bgColor="#fff" shadow>
         1
       </Box>
@@ -13,7 +14,7 @@ const BoxPage: NextPage = () => {
       </Box>
       <Box shadow>3</Box>
       <Box shadow>4</Box>
-    </div>
+    </Flex>
   );
 };
 

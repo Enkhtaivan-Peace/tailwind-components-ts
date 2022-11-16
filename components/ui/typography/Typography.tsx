@@ -1,9 +1,10 @@
-import React from "react";
-import { checkTypographyProps } from "../_helpers";
-import { ITypography } from "./_interface";
 /**
  * @createdBy Phill Anderson 2022/11/15
  */
+import React from "react";
+import { checkTypographyProps } from "./_helpers";
+import { ITypography } from "./_interface";
+
 export const Title = (props: ITypography): JSX.Element => {
   const { text, fontSize } = props;
   const styleObject = {
