@@ -1,2 +1,10 @@
 .button {
 }
+.iconButton {
+  display: flex;
+  align-items: center;
+  svg,
+  p {
+    display: inline;
+  }
+}
