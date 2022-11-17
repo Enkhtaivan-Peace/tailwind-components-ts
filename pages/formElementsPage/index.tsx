@@ -2,6 +2,8 @@ import Flex from "components/ui/flex/Flex";
 import IconInput from "components/ui/input/iconInput/IconInput";
 import IconInputUI from "components/ui/input/iconInput/IconInputUI";
 import InputUI from "components/ui/input/InputUI";
+import Selectbox from "components/ui/selectbox/Selectbox";
+import SelectUI from "components/ui/selectbox/SelectUI";
 import { Text, Title } from "components/ui/typography/Typography";
 import { NextPage } from "next";
 import React from "react";
@@ -16,12 +18,25 @@ function IconDiv(props: any): JSX.Element {
 }
 
 const FormElementsPage: NextPage = () => {
+  const options = [
+    { label: "selectLabel1", value: 0 },
+    { label: "selectLabel2", value: 1 },
+    { label: "selectLabel3", value: 2 },
+    { label: "selectLabel4", value: 3 },
+    { label: "selectLabel5", value: 4 },
+    { label: "selectLabel6", value: 5 },
+    { label: "selectLabel7", value: 6 },
+    { label: "selectLabel8", value: 7 },
+    { label: "selectLabel9", value: 8 },
+    { label: "selectLabel10", value: 9 },
+    { label: "selectLabel11", value: 10 },
+  ];
   return (
     <Flex column gap={5}>
       <Text
         text="primary secondary, warning, danger, info, success, bright, disabled"
-        info
-        semiBold
+        warning
+        bold
       />
       <InputUI inputname="username" placeholder="primary input" primary />
       <InputUI inputname="username" placeholder="secondary input" secondary />
@@ -53,6 +68,13 @@ const FormElementsPage: NextPage = () => {
         end
       />
       <IconInputUI inputname="warningIconInput" icon={<AiFillMail />} warning />
+
+      <Title text="Selectbox : " warning bold />
+      <SelectUI
+        inputname={"select1"}
+        options={options}
+        defaultValue={options[0]}
+      />
     </Flex>
   );
 };
