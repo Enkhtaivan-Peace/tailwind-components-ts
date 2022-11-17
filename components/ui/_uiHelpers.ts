@@ -56,3 +56,27 @@ export function checkBackgroundColor(props: any): string | void {
   else if (props.disabled) return "bg-disabled";
   else return;
 }
+
+export function checkBorderColor(props: any): string | void {
+  if (props.primary) return "border-primary";
+  else if (props.secondary) return "border-secondary";
+  else if (props.danger) return "border-danger";
+  else if (props.warning) return "border-warning";
+  else if (props.success) return "border-success";
+  else if (props.info) return "border-info";
+  else if (props.bright) return "border-bright";
+  else if (props.disabled) return "border-disabled";
+  else return;
+}
+
+export function checkFocusBorderColor(props: any): string | void {
+  if (props.primary) return "focus:border-primary";
+  else if (props.secondary) return "focus:border-secondary";
+  else if (props.danger) return "focus:border-danger";
+  else if (props.warning) return "focus:border-warning";
+  else if (props.success) return "focus:border-success";
+  else if (props.info) return "focus:border-info";
+  else if (props.bright) return "focus:border-bright";
+  else if (props.disabled) return "focus:border-disabled";
+  else return;
+}

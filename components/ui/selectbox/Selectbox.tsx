@@ -1,6 +1,7 @@
 import React, { FC, useState, useEffect } from "react";
 import { ISelectbox, ISelectOption } from "./_interface";
 import { FiChevronDown } from "react-icons/fi";
+import { checkFocusBorderColor } from "../_uiHelpers";
 function Selectbox(props: ISelectbox) {
   const { value, handleSelect, options } = props;
   const [isExpanded, setIsExpanded] = useState<boolean>(false);
@@ -19,7 +20,9 @@ function Selectbox(props: ISelectbox) {
   };
   return (
     <button
-      className=" flex items-center justify-between relative w-full px-2 py-1 border focus:border-secondary bg-white rounded drop-shadow-md transition"
+      className={`flex items-center justify-between relative w-full px-2 py-1 border ${checkFocusBorderColor(
+        props
+      )} bg-white rounded drop-shadow-md transition`}
       onClick={handleExpand}
     >
       <label className="cursor-pointer">{value?.label}</label>

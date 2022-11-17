@@ -74,6 +74,13 @@ const FormElementsPage: NextPage = () => {
         inputname={"select1"}
         options={options}
         defaultValue={options[0]}
+        primary
+      />
+      <SelectUI
+        inputname={"select2"}
+        options={options}
+        defaultValue={options[0]}
+        secondary
       />
     </Flex>
   );
