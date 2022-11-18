@@ -61,7 +61,7 @@ function Selectbox(props: ISelectbox): JSX.Element {
     <div>
       <button
         ref={containerRef}
-        className={`flex items-center justify-between relative w-full px-2 py-1 border ${checkFocusBorderColor(
+        className={`flex items-center  justify-between relative  w-full px-2 py-1 border ${checkFocusBorderColor(
           props
         )}
       bg-white rounded drop-shadow-md transition`}
@@ -75,7 +75,7 @@ function Selectbox(props: ISelectbox): JSX.Element {
         <ul
           className={`absolute top-9 left-0 w-full p-2  bg-white rounded-sm ${
             isExpanded ? "visible" : "hidden"
-          } z-50`}
+          } z-[99999]`}
         >
           {options.map((option, index) => (
             <li

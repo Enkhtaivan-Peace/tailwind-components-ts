@@ -9,15 +9,15 @@ function Menu(props: IMenu): JSX.Element {
 
   return (
     <nav className="menu">
-      <MenuItem text="Home" href="/" />
-      <MenuItem text="Typography" href="/typographyPage" />
-      <MenuItem text="button" href="/buttonPage" />
-      <MenuItem text="grid" href="/gridPage" />
-      <MenuItem text="box" href="/boxPage" />
-      <MenuItem text="image" href="/imgPage" />
-      <MenuItem text="loader" href="/loaderPage" />
-      <MenuItem text="formElements" href="/formElementsPage" />
-      <MenuItem text="ethers" href="/ethersPage" />
+      <MenuItem text="Admin Home" href="/_admin/adminLandingPage" />
+      <MenuItem text="Typography" href="/_admin/typographyPage" />
+      <MenuItem text="button" href="/_admin/buttonPage" />
+      <MenuItem text="grid" href="/_admin/gridPage" />
+      <MenuItem text="box" href="/_admin/boxPage" />
+      <MenuItem text="image" href="/_admin/imgPage" />
+      <MenuItem text="loader" href="/_admin/loaderPage" />
+      <MenuItem text="formElements" href="/_admin/formElementsPage" />
+      <MenuItem text="ethers" href="/_admin/ethersPage" />
     </nav>
   );
 }
