@@ -5,11 +5,11 @@ import { IHead } from "./_interface";
  * @createdBy Phill Anderson 2022/11/15
  */
 function NextHead(props: IHead): JSX.Element {
-  const {} = props;
+  const { title, meta } = props;
   return (
     <Head>
-      <title>tailwind components for LsWare team</title>
-      <meta name="description" content="using typescript and tailwind nextjs" />
+      <title>{title}</title>
+      <meta name={meta?.name} content={meta?.content} />
       <link rel="icon" href="./ico.png" />
     </Head>
   );

@@ -4,7 +4,7 @@ import Header from "./header/Header";
 import Footer from "./footer/Footer";
 import Sidebar from "./sidebar/Sidebar";
 import MobileMenu from "./mobileMenu/MobileMenu";
-import Head from "./head/NextHead";
+import NextHead from "./head/NextHead";
 import Main from "./main/Main";
 
 function Layout(props: ILayout): JSX.Element {
@@ -12,7 +12,10 @@ function Layout(props: ILayout): JSX.Element {
 
   return (
     <div className="appContainer">
-      <Head />
+      <NextHead
+        title={"tailwind code base"}
+        meta={{ name: "dwad", content: "this is meta content" }}
+      />
       <Header />
       <Sidebar />
       <MobileMenu />
