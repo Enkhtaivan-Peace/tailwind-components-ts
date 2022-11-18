@@ -2,7 +2,7 @@ import React from "react";
 import { NextPage } from "next";
 import { useSession, signIn, signOut } from "next-auth/react";
 
-const LoginPage: NextPage = () => {
+export default function LoginPage() {
   const { data: session } = useSession();
   if (session) {
     return (
@@ -17,6 +17,4 @@ const LoginPage: NextPage = () => {
       you are not signed in. <button onClick={() => signIn()}>Sign in</button>
     </div>
   );
-};
-
-export default LoginPage;
+}

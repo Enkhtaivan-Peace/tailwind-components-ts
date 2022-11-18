@@ -9,6 +9,11 @@
   .active {
     @apply bg-zinc-400;
   }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 @layer components {
   @import "./css_components/typography";

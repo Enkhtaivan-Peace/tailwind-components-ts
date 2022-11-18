@@ -1,4 +1,4 @@
-import Layout from "section/admin/layout/Layout";
+import Layout from "components/layouts/admin/layout/Layout";
 import type { AppProps } from "next/app";
 import { Provider } from "react-redux";
 import { ChainId, ThirdwebProvider } from "@thirdweb-dev/react";

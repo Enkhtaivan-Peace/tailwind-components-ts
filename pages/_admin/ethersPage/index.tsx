@@ -8,7 +8,7 @@ import useWeb3 from "web3/useWeb3";
 import { Text, Title } from "components/ui/typography/Typography";
 import Flex from "components/ui/flex/Flex";
 import { ConnectWallet, useContract, Web3Button } from "@thirdweb-dev/react";
-import NextHead from "section/admin/layout/head/NextHead";
+import NextHead from "components/layouts/admin/layout/head/NextHead";
 const EthersPage: NextPage = () => {
   const { address, connectMetaMask, disconnect } = useWeb3();
   // const { contract } = useContract(address); //энийг яаж ажиллуулах?

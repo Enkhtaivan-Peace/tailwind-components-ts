@@ -40,6 +40,8 @@ module.exports = {
           DEFAULT: "#7F8C8D",
           hovered: "#95A5A6",
         },
+        transparentWhite: "rgba(255 , 255 , 255 , 0)",
+        transparentBlack: "rgba(0 , 0 , 0 , .4)",
       },
     },
     fontFamily: {},
