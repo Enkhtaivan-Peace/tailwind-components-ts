@@ -18,8 +18,9 @@ function Menu(props: IMenu): JSX.Element {
       <MenuItem text="loader" href="/_admin/loaderPage" />
       <MenuItem text="formElements" href="/_admin/formElementsPage" />
       <MenuItem text="ethers" href="/_admin/ethersPage" />
-      <MenuItem text="PreRenderingPages" href="/_admin/PreRenderingPages" />
+      <MenuItem text="PreRenderingPages" href="/_admin/preRenderingPages" />
       <MenuItem text="Cards" href="/_admin/cardsPage" />
+      <MenuItem text="swiper" href="/_admin/swiperPage" />
     </nav>
   );
 }

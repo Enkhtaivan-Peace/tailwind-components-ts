@@ -11,7 +11,7 @@ import {
  */
 export function checkTypographyProps(props: any): any {
   const fontSize = checkFontSize(props);
-  const fontWeight = checkFontWeight(props);
+  const fontWeight = checkFontWeight(props, true);
   const fontItalic = checkItalic(props);
   const fontCustomSize = checkCustomFontSize(props);
   const fontColor = checkColor(props);

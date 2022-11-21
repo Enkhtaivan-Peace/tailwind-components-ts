@@ -1,19 +1,16 @@
+import Card from "components/ui/card/Card";
 import GradientLayer from "components/ui/gradientLayer/GradientLayer";
 import Img from "components/ui/img/Img";
 import { Title } from "components/ui/typography/Typography";
 import Link from "next/link";
 import React from "react";
-import { ICard } from "./_interface";
+import { ICustomCard } from "./_interface";
 
-function Card(props: ICard): JSX.Element {
-  const { href, colSpan, rowSpan, square } = props;
+function Card1(props: ICustomCard): JSX.Element {
+  const { href, square } = props;
 
-  const styleObj = {
-    gridColumn: `span ${colSpan ? colSpan : 1}`,
-    gridRow: `span ${rowSpan ? rowSpan : 1}`,
-  };
   return (
-    <div style={styleObj} className="w-full h-full rounded overflow-hidden">
+    <Card {...props}>
       <Link href={href ? href : ""} className="relative">
         <GradientLayer />
         <Img
@@ -25,8 +22,8 @@ function Card(props: ICard): JSX.Element {
           <Title text="TamTam" bright />
         </div>
       </Link>
-    </div>
+    </Card>
   );
 }
 
-export default Card;
+export default Card1;

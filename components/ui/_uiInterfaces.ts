@@ -21,6 +21,8 @@ export interface IVariant {
   info?: boolean;
   success?: boolean;
   bright?: boolean;
+  white?: boolean;
+  dark?: boolean;
   disabled?: boolean;
 }
 export interface IText {

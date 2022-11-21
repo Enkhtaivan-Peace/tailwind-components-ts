@@ -1,4 +1,4 @@
-import { GetStaticProps } from "next";
+import { GetStaticPaths, GetStaticProps } from "next";
 import React from "react";
 
 function Post({ post }: any) {
@@ -21,7 +21,7 @@ export const getStaticProps: GetStaticProps = async (context) => {
   };
 };
 // боломжит бүх url - үүдийг гаргаж өгдөг функц
-export const getStaticPaths = async () => {
+export const getStaticPaths: GetStaticPaths = async () => {
   const res = await fetch(`https://jsonplaceholder.typicode.com/posts`);
   const posts = await res.json();
 

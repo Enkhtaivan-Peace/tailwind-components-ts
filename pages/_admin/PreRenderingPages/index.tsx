@@ -1,5 +1,6 @@
 import { Title } from "components/ui/typography/Typography";
 import { GetStaticProps, NextPage } from "next";
+import Link from "next/link";
 import React from "react";
 
 const PreRenderingPage: NextPage = (props: any) => {
@@ -7,6 +8,12 @@ const PreRenderingPage: NextPage = (props: any) => {
   return (
     <div>
       <Title text="Static Generation page:" semiBold info />
+      <Link
+        href="/_admin/preRenderingPages/ssrPage"
+        className=" px-2 py-1 rounded text-white bg-green-200"
+      >
+        go to ssr page
+      </Link>
       {/* <pre> {JSON.stringify(posts, undefined, 2)}</pre> */}
     </div>
   );

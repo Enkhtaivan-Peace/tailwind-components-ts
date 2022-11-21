@@ -16,7 +16,7 @@ export function checkCustomFontSize(props: any): string | void {
   else return;
 }
 
-export function checkFontWeight(props: any): string | void {
+export function checkFontWeight(props: any, isTitle: boolean): string | void {
   if (props.thin) return "font-thin";
   else if (props.extraLight) return "font-extraLight";
   else if (props.light) return "font-light";
@@ -25,7 +25,7 @@ export function checkFontWeight(props: any): string | void {
   else if (props.semiBold) return "font-semibold";
   else if (props.bold) return "font-bold";
   else if (props.extraBold) return "font-extrabold";
-  else return;
+  else return isTitle ? "font-semibold" : "";
 }
 
 export function checkItalic(props: any): string | void {
@@ -41,6 +41,7 @@ export function checkColor(props: any): string | void {
   else if (props.info) return "text-info";
   else if (props.success) return "text-success";
   else if (props.bright) return "text-bright";
+  else if (props.white) return "text-white";
   else if (props.disabled) return "text-disabled";
   else return;
 }
@@ -53,6 +54,7 @@ export function checkBackgroundColor(props: any): string | void {
   else if (props.info) return "bg-info";
   else if (props.success) return "bg-success";
   else if (props.bright) return "bg-bright";
+  else if (props.dark) return "bg-black";
   else if (props.disabled) return "bg-disabled";
   else return;
 }

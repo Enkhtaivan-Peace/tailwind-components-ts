@@ -1,0 +1,16 @@
+.nextBtn,
+.prevBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 100;
+  font-size: 50px;
+}
+.nextBtn {
+  right: -10px;
+  z-index: 1000;
+}
+
+.prevBtn {
+  left: -20px;
+}
