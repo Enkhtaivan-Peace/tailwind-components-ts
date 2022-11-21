@@ -5,6 +5,7 @@ import storageStore from "common/storage/storageStore";
 import counterReducer from "./counter/counterSlice";
 import sidebarReducer from "./sidebar/sidebarSlice";
 import authReducer from "./auth/authSlice";
+import productReducer from "./products/productSlice";
 export const store = configureStore({
   reducer: {
     auth: authReducer,
@@ -13,6 +14,7 @@ export const store = configureStore({
     cookies: cookieStore,
     storage: storageStore,
     counter: counterReducer,
+    products: productReducer,
   },
 });
 

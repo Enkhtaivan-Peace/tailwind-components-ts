@@ -16,6 +16,7 @@
   }
 }
 @layer components {
+  @import "./css_components/scrollbar";
   @import "./css_components/typography";
   @import "./css_components/_hamburger";
   @import "./css_components/_button";

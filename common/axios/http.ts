@@ -11,7 +11,7 @@ import { getLocal } from "common/storage/storageHook";
 // });
 
 // Axios.defaults.withCredentials = true; // cookie - д бга бүх зүйлийг rest service рүү дамжуулах тохиргоо
-axios.defaults.baseURL = config.Url.BACKEND_URL;
+axios.defaults.baseURL = config.Url.NEXT_PUBLIC_BACKEND_URL;
 const token = getLocal(LocalName.TOKEN);
 
 if (token) {

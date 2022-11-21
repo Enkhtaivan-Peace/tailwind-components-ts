@@ -1,4 +1,4 @@
-import { IStatus } from "redux/_interface";
+import { IGeneralState } from "redux/_reduxInterface";
 
 export interface ILoginData {
   email: string;
@@ -17,4 +17,4 @@ export interface IResLogin {
   user: IUser | null;
 }
 
-export interface IAuthState extends IStatus, IResLogin {}
+export interface IAuthState extends IGeneralState, IResLogin {}

@@ -16,7 +16,10 @@ export function checkCustomFontSize(props: any): string | void {
   else return;
 }
 
-export function checkFontWeight(props: any, isTitle: boolean): string | void {
+export function checkFontWeight(
+  props: any,
+  isTitle: boolean = false
+): string | void {
   if (props.thin) return "font-thin";
   else if (props.extraLight) return "font-extraLight";
   else if (props.light) return "font-light";

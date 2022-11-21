@@ -10,6 +10,8 @@ const CategoryFilterMenuPage: NextPage = () => {
       .then((res) => res.json())
       .then((json) => setCategories(json));
   }, []);
+  console.log("PROCESS.ENV++++++", process.env.NEXTAUTH_URL);
+
   return (
     <>
       <NextHead
