@@ -4,8 +4,8 @@ import { SlideNextBtn, SlidePrevBtn } from "./controlButtons";
 function Controllers(): JSX.Element {
   return (
     <div className="">
-      <SlidePrevBtn />
-      <SlideNextBtn />
+      <SlidePrevBtn id={""} />
+      <SlideNextBtn id={""} />
     </div>
   );
 }

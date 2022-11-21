@@ -6,11 +6,15 @@ import { Text } from "components/ui/typography/Typography";
 import { useSwiper, useSwiperSlide } from "swiper/react";
 import { GrPrevious, GrNext } from "react-icons/gr";
 import Circle from "components/ui/circle/Circle";
+import { IControlsButton } from "./_interface";
 
 export const SlideNextBtn = forwardRef(
-  (props: any, ref: React.ForwardedRef<HTMLButtonElement>): JSX.Element => {
+  (
+    props: IControlsButton,
+    ref: React.ForwardedRef<HTMLButtonElement>
+  ): JSX.Element => {
     return (
-      <button ref={ref} className="nextBtn">
+      <button id={props.id} ref={ref} className="nextBtn">
         <Circle info>
           <GrNext color="#fff" />
         </Circle>
@@ -19,9 +23,9 @@ export const SlideNextBtn = forwardRef(
   }
 );
 export const SlidePrevBtn = forwardRef(
-  (props: any, ref: React.ForwardedRef<HTMLButtonElement>) => {
+  (props: IControlsButton, ref: React.ForwardedRef<HTMLButtonElement>) => {
     return (
-      <button ref={ref} className="prevBtn">
+      <button id={props.id} ref={ref} className="prevBtn">
         <Circle info>
           <GrPrevious />
         </Circle>

@@ -1,7 +1,8 @@
 import Slider from "components/material/slider/Slider";
 import { NextPage } from "next";
 import React, { useState, useEffect } from "react";
-
+import SwiperCore, { Navigation } from "swiper";
+SwiperCore.use([Navigation]);
 const SwiperPage: NextPage = () => {
   const [products, setProducts] = useState<Array<any>>([]);
   useEffect(() => {
@@ -10,8 +11,11 @@ const SwiperPage: NextPage = () => {
       .then((json) => setProducts(json.products));
   }, []);
   return (
-    <div className="container">
-      <Slider items={products} />
+    <div className="container mx-auto">
+      <Slider
+        items={products}
+        nextPrevIds={{ next: "slider_1_nextBtn", prev: "slider_1_prevBtn" }}
+      />
     </div>
   );
 };
