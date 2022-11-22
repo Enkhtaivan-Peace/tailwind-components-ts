@@ -22,7 +22,7 @@ export const fetchProducts = createAsyncThunk(
 );
 
 const initialProductsState: IProductsState = {
-  products: null,
+  products: undefined,
   message: null,
   status: "idle",
   success: false,
@@ -30,7 +30,13 @@ const initialProductsState: IProductsState = {
 const productSlice = createSlice({
   name: "products",
   initialState: initialProductsState,
-  reducers: {},
+  reducers: {
+    setProducts(state, action: PayloadAction<any>) {
+      console.log("end: ", action.payload.data.products);
+
+      state.products = action.payload.data.products;
+    },
+  },
   extraReducers: (builder) => {
     builder
       .addCase(fetchProducts.pending, (state, action) => {
@@ -48,6 +54,6 @@ const productSlice = createSlice({
   },
 });
 
-export const selectSidebarStore = (state: RootState) => state.products;
-export const {} = productSlice.actions;
+export const selectProductStore = (state: RootState) => state.products;
+export const { setProducts } = productSlice.actions;
 export default productSlice.reducer;

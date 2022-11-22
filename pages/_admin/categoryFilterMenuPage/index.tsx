@@ -1,17 +1,12 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
+import { GetStaticProps, NextPage } from "next";
 import NextHead from "components/layouts/admin/layout/head/NextHead";
-import CategoryFilteredMenu from "components/material/categoryFilteredMenu/CategoryFilteredMenu";
-import { NextPage } from "next";
+import CategoryFilteredData from "components/material/categoryFilteredData/CategoryFilteredData";
+import useProducts from "redux/products/useProducts";
 
-const CategoryFilterMenuPage: NextPage = () => {
-  const [categories, setCategories] = useState<Array<any>>([]);
-  useEffect(() => {
-    fetch("https://dummyjson.com/products/categories")
-      .then((res) => res.json())
-      .then((json) => setCategories(json));
-  }, []);
-  console.log("PROCESS.ENV++++++", process.env.NEXTAUTH_URL);
-
+const CategoryFilterMenuPage: NextPage = (props: any) => {
+  const { products, categories } = props;
+  useProducts(products);
   return (
     <>
       <NextHead
@@ -19,10 +14,25 @@ const CategoryFilterMenuPage: NextPage = () => {
         meta={{ name: "adwawd", content: "" }}
       />
       <div>
-        <CategoryFilteredMenu categories={categories} />
+        <CategoryFilteredData categories={categories} model="products" />
       </div>
     </>
   );
+};
+// SG  - мэдээлэл нь тогтмол байдаг хуудсыг сервэр талд урьдчилан build хийж cache -лээд тэдгээр cache-лэгдсэн хуудсыг client тал руу илгээнэ
+export const getStaticProps: GetStaticProps = async (context) => {
+  const prods = await fetch("https://dummyjson.com/products");
+  const cats = await fetch("https://dummyjson.com/products/categories");
+  const products = await prods.json();
+  const categories = await cats.json();
+
+  if (!products) {
+    return { notFound: true };
+  }
+  return {
+    props: { products, categories },
+    // revalidate: 10, // ISR - ийн тохиргоо
+  };
 };
 
 export default CategoryFilterMenuPage;

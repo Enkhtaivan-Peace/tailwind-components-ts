@@ -1,0 +1,6 @@
+.category-menu {
+  @apply px-2 py-1 cursor-pointer text-primary;
+}
+.catmenu-active {
+  @apply text-white bg-slate-500 cursor-pointer;
+}
