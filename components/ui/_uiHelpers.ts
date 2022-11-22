@@ -85,3 +85,10 @@ export function checkFocusBorderColor(props: any): string | void {
   else if (props.disabled) return "focus:border-disabled";
   else return;
 }
+
+export function checkWidthHeight(width: number, height: number): string | void {
+  if (width | height) {
+    return `w-[${width}px] h-[${height}px]`;
+  }
+  return;
+}

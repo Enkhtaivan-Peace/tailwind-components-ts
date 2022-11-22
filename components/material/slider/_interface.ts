@@ -3,6 +3,13 @@
  */
 export interface ISlider {
   items: Array<any>;
+  cardName: "CARD1" | "CARD2" | "CARD3";
+  slidesPerView: {
+    lg?: number;
+    md?: number;
+    sm?: number;
+    xs?: number;
+  };
 }
 
 export interface ISlide {}

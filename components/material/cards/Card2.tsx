@@ -16,7 +16,7 @@ function Card2(props: ICustomCard): JSX.Element {
       </div>
       <div className=" h-1/3 py-10 relative text-center bg-black ">
         <div className="  absolute -top-7 left-[50%] -translate-x-[50%] bg-white p-[2px] rounded-full overflow-hidden">
-          <Circle dark>
+          <Circle dark width={50}>
             <Image src="/img/user.png" alt="alt" width={100} height={100} />
           </Circle>
         </div>

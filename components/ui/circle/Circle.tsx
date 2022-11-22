@@ -1,12 +1,18 @@
 import React from "react";
 import { ICircle } from "./_interface";
-import Image from "next/image";
-import { checkBackgroundColor } from "../_uiHelpers";
+import { checkCircleProps } from "./_helpers";
 
 function Circle(props: ICircle): JSX.Element {
-  const { children } = props;
+  const { children, width } = props;
+
+  const style = {
+    width: width ? width : "auto",
+    height: width ? width : "auto",
+  };
   return (
-    <div className={`circle ${checkBackgroundColor(props)}`}>{children}</div>
+    <div style={style} className={`circle ${checkCircleProps(props)}`}>
+      {children}
+    </div>
   );
 }
 

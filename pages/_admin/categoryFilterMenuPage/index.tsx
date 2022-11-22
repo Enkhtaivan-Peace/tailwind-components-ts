@@ -16,6 +16,13 @@ const CategoryFilterMenuPage: NextPage = (props: any) => {
       <div>
         <CategoryFilteredData categories={categories} model="products" />
       </div>
+      <div>
+        <CategoryFilteredData
+          categories={categories}
+          model="products"
+          isSlideredData
+        />
+      </div>
     </>
   );
 };

@@ -1,4 +1,6 @@
 import Slider from "components/material/slider/Slider";
+import Flex from "components/ui/flex/Flex";
+import { Title } from "components/ui/typography/Typography";
 import { NextPage } from "next";
 import React, { useState, useEffect } from "react";
 const SwiperPage: NextPage = () => {
@@ -10,8 +12,31 @@ const SwiperPage: NextPage = () => {
   }, []);
   return (
     <div className="container mx-auto">
-      <Slider items={products} />
-      <Slider items={products} />
+      <Flex column gap={50}>
+        <Title text="Default slider:" info bold />
+        <Slider
+          items={products}
+          cardName="CARD2"
+          slidesPerView={{
+            lg: 0,
+            md: 0,
+            sm: 0,
+            xs: 0,
+          }}
+        />
+        <Title text="slidesPerView props slider:" info bold />
+        <Slider
+          items={products}
+          cardName="CARD2"
+          slidesPerView={{ lg: 4, md: 3, sm: 1 }}
+        />
+        <Title text="slidesPerView props slider:" info bold />
+        <Slider
+          items={products}
+          cardName="CARD2"
+          slidesPerView={{ lg: 5, md: 3, sm: 1 }}
+        />
+      </Flex>
     </div>
   );
 };
