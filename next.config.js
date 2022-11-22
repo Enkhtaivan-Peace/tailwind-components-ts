@@ -4,4 +4,7 @@ module.exports = {
   env: {
     NEXT_PUBLIC_BACKEND_URL: process.env.NEXT_PUBLIC_BACKEND_URL,
   },
+  images: {
+    domains: ["https://dummyjson.com", "https://idummyjson.com"],
+  },
 };

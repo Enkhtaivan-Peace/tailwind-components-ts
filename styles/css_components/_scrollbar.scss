@@ -5,3 +5,7 @@
   scrollbar-width: none !important;
   -ms-overflow-style: none !important;
 }
+
+.smooth-scroll-container {
+  @apply fixed top-0 left-0 w-full h-full overflow-hidden;
+}

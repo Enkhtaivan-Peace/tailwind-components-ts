@@ -1,6 +1,12 @@
-import React, { useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { ISlider } from "./_interface";
-import SwiperCore, { Navigation, Pagination, Scrollbar, A11y } from "swiper";
+import SwiperCore, {
+  Navigation,
+  Pagination,
+  Scrollbar,
+  A11y,
+  EffectFlip,
+} from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Card2 from "../cards/Card2";
 import "swiper/css";
@@ -11,10 +17,10 @@ import Controllers from "./Controllers";
 import { SlidePrevBtn, SlideNextBtn } from "./controlButtons";
 
 function Slider(props: ISlider): JSX.Element {
-  const {
-    items,
-    nextPrevIds: { prev, next },
-  } = props;
+  const { items } = props;
+  const [swiper, setSwiper] = React.useState<any>();
+  const prevRef = React.useRef() as React.MutableRefObject<any>;
+  const nextRef = React.useRef() as React.MutableRefObject<any>;
 
   const slides =
     items?.length > 0 &&
@@ -23,16 +29,25 @@ function Slider(props: ISlider): JSX.Element {
         <Card2 item={item} />
       </SwiperSlide>
     ));
-  console.log(prev, next);
+
+  useEffect(() => {
+    if (swiper && swiper.navigation) {
+      swiper.navigation.prevEl = prevRef?.current;
+      swiper.navigation.nextEl = nextRef?.current;
+      swiper.navigation.init();
+      swiper.navigation.update();
+    }
+    console.log(swiper);
+  }, [swiper]);
   return (
     <div className="swiperWrapper">
       <Swiper
         modules={[Navigation, Scrollbar, A11y]}
         spaceBetween={15}
         draggable
-        onSwiper={(swiper) => console.log(swiper)}
+        onSwiper={(swiper) => setSwiper(swiper)}
         onSlideChange={() => console.log("slide change")}
-        navigation={{ prevEl: prev, nextEl: next }}
+        navigation={{ prevEl: prevRef?.current, nextEl: nextRef?.current }}
         slidesPerView={1}
         breakpoints={{
           768: {
@@ -45,8 +60,8 @@ function Slider(props: ISlider): JSX.Element {
       >
         {slides}
       </Swiper>
-      <SlidePrevBtn id={prev} />
-      <SlideNextBtn id={next} />
+      <SlidePrevBtn ref={prevRef} />
+      <SlideNextBtn ref={nextRef} />
     </div>
   );
 }

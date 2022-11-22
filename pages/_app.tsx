@@ -11,11 +11,11 @@ function MyApp({ Component, pageProps }: AppProps<{ session: Session }>) {
   return (
     <ThirdwebProvider desiredChainId={activeChainId}>
       <Provider store={store}>
-        <Layout>
-          <SessionProvider session={pageProps.session} refetchInterval={5 * 60}>
+        <SessionProvider session={pageProps.session} refetchInterval={5 * 60}>
+          <Layout>
             <Component {...pageProps} />
-          </SessionProvider>
-        </Layout>
+          </Layout>
+        </SessionProvider>
       </Provider>
     </ThirdwebProvider>
   );

@@ -6,4 +6,6 @@ import { IChildren } from "../_uiInterfaces";
 export interface IFlex extends IChildren {
   column?: boolean;
   gap?: number;
+  between?: boolean;
+  className?: string;
 }

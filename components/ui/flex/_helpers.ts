@@ -7,8 +7,14 @@ function checkDirection(column: boolean): string {
   return column ? "flex-col" : "flex-row";
 }
 
+function className(padding: string): string {
+  return padding;
+}
+
 export function checkFlexProps(props: IFlex): string {
   const direction = checkDirection(props.column!);
-  const classes = [direction].join(" ");
+  const justifyContent = props.between ? "justify-between" : "";
+  const classNames = className(props.className!);
+  const classes = [direction, justifyContent, classNames].join(" ");
   return classes;
 }

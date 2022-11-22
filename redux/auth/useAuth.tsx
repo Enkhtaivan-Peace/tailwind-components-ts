@@ -1,3 +1,6 @@
+/**
+ * @createdBy Phill Anderson 2022/11/15
+ */
 import React, { useEffect, useState } from "react";
 import useCookies from "common/cookie/useCookies";
 import { getLocal, removeLocal, setLocal } from "common/storage/storageHook";

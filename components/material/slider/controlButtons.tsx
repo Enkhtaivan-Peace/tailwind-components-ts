@@ -14,10 +14,10 @@ export const SlideNextBtn = forwardRef(
     ref: React.ForwardedRef<HTMLButtonElement>
   ): JSX.Element => {
     return (
-      <button id={props.id} ref={ref} className="nextBtn">
-        <Circle info>
+      <button id={props.id} ref={ref} className="nextBtn -right-10">
+        <div className=" bg-blue-400 rounded-full p-4 text-white">
           <GrNext color="#fff" />
-        </Circle>
+        </div>
       </button>
     );
   }
@@ -25,10 +25,10 @@ export const SlideNextBtn = forwardRef(
 export const SlidePrevBtn = forwardRef(
   (props: IControlsButton, ref: React.ForwardedRef<HTMLButtonElement>) => {
     return (
-      <button id={props.id} ref={ref} className="prevBtn">
-        <Circle info>
-          <GrPrevious />
-        </Circle>
+      <button id={props.id} ref={ref} className="prevBtn -left-10">
+        <div className=" bg-blue-400 rounded-full p-4 text-white">
+          <GrPrevious color="#fff" />
+        </div>
       </button>
     );
   }
