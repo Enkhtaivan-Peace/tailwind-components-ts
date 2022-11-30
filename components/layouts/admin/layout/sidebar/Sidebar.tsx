@@ -57,6 +57,10 @@ const menuItems: Array<IMenuItem> = [
     text: "categoryFiltered menu",
     href: "/_admin/categoryFilterMenuPage",
   },
+  {
+    text: "SkeletonLoader",
+    href: "/_admin/skeletonLoaderPage",
+  },
 ];
 
 function Sidebar(props: ISidebar): JSX.Element {

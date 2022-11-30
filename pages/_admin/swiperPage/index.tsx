@@ -36,6 +36,17 @@ const SwiperPage: NextPage = () => {
           cardName="CARD2"
           slidesPerView={{ lg: 5, md: 3, sm: 1 }}
         />
+        <Title text="Single Slider:" info bold />
+        <Slider
+          items={products}
+          cardName="CARD2"
+          slidesPerView={{
+            lg: 1,
+            md: 1,
+            sm: 1,
+            xs: 1,
+          }}
+        />
       </Flex>
     </div>
   );

@@ -71,8 +71,13 @@ function Slider(props: ISlider): JSX.Element {
       >
         {slides}
       </Swiper>
-      <SlidePrevBtn ref={prevRef} />
-      <SlideNextBtn ref={nextRef} />
+      {
+        swiper &&
+        <>
+          <SlidePrevBtn ref={prevRef} />
+          <SlideNextBtn ref={nextRef} />
+        </>
+      }
     </div>
   );
 }
