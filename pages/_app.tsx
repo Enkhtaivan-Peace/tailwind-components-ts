@@ -1,13 +1,19 @@
-import Layout from "components/layouts/admin/layout/Layout";
-import type { AppProps } from "next/app";
 import { Provider } from "react-redux";
-import { ChainId, ThirdwebProvider } from "@thirdweb-dev/react";
-import "../styles/globals.scss";
-import { store } from "../redux/store";
+import type { AppProps } from "next/app";
 import { SessionProvider } from "next-auth/react";
-import { Session } from "next-auth";
-function MyApp({ Component, pageProps }: AppProps<{ session: Session }>) {
+import { ChainId, ThirdwebProvider } from "@thirdweb-dev/react";
+import Layout from "components/layouts/admin/layout/Layout";
+import { store } from "../redux/store";
+import { useRouter } from "next/router";
+import { appWithTranslation } from "next-i18next";
+import { IntlProvider } from "react-intl";
+import "../styles/globals.scss";
+
+function MyApp({ Component, pageProps }: AppProps) {
   const activeChainId = ChainId.Goerli;
+  const { locale } = useRouter() as any;
+  // console.log('locale"', locale);
+
   return (
     <ThirdwebProvider desiredChainId={activeChainId}>
       <Provider store={store}>
@@ -21,4 +27,4 @@ function MyApp({ Component, pageProps }: AppProps<{ session: Session }>) {
   );
 }
 
-export default MyApp;
+export default appWithTranslation(MyApp);

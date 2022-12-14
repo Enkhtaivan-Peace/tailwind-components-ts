@@ -22,7 +22,9 @@ function Header(props: IHeader): JSX.Element {
 
   return (
     <header className=" header">
-      <Icon />
+      <Flex gap={10}>
+        <Icon />
+      </Flex>
       <Hamburger onClick={handleClick} />
       {session?.user && (
         <Flex gap={10}>

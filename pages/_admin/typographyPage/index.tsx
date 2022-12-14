@@ -1,6 +1,7 @@
 import React from "react";
 import { NextPage } from "next";
-import { Text, Title } from "components/ui/typography/Typography";
+import { Marque, Text, Title } from "components/ui/typography/Typography";
+import Flex from "components/ui/flex/Flex";
 
 const TypographyPage: NextPage = () => {
   return (
@@ -48,6 +49,23 @@ const TypographyPage: NextPage = () => {
       <Title text="Custom size Title" xxl fontSize={50} disabled />
       <hr className="my-10" />
 
+      <Title text="Tooltip typography:" tooltip="энэ бол tooltip" xxl info />
+      <Text
+        text="lorem ipsum dolor sit amet consectetur"
+        tooltip="энэ бол tooltip текст"
+      />
+      <Title text="Marquee text:" />
+      <Marque direction="right">
+        <Flex gap={10}>
+          <Text text="текст 1" />
+          <Text text="текст 2" />
+          <Text text="текст 3" />
+          <Text text="текст 4" />
+          <Text text="текст 5" />
+          <Text text="текст 6" />
+        </Flex>
+      </Marque>
+      <hr className="my-10" />
       <Title text="Text paragraphs: " xxl bold />
       <Text
         xs
