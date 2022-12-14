@@ -1,7 +1,7 @@
 import React from "react";
 
 function SiteSidebar() {
-  return <div>SiteSidebar</div>;
+  return <aside>SiteSidebar</aside>;
 }
 
 export default SiteSidebar;

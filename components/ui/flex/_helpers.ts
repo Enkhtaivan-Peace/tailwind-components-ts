@@ -1,20 +1,34 @@
 /**
  * @createdBy Phill Anderson 2022/11/16
  */
-import { IFlex } from "./_interface";
+import { ICenterObj, IFlex } from "./_interface";
 
 function checkDirection(column: boolean): string {
   return column ? "flex-col" : "flex-row";
 }
 
-function className(padding: string): string {
-  return padding;
+function checkClassNames(classNames: string): string {
+  return classNames;
+}
+
+function checkCentered(centerObj: ICenterObj): string | void {
+  const { x, y } = centerObj;
+  if (x && y) {
+    return "items-center justify-center";
+  } else if (y) {
+    return "items-center";
+  } else if (x) {
+    return "justify-center";
+  }
+  return;
 }
 
 export function checkFlexProps(props: IFlex): string {
-  const direction = checkDirection(props.column!);
-  const justifyContent = props.between ? "justify-between" : "";
-  const classNames = className(props.className!);
-  const classes = [direction, justifyContent, classNames].join(" ");
+  const { column, className, between, center } = props;
+  const direction = checkDirection(column!);
+  const justifyContent = between ? "justify-between" : "";
+  const centered = checkCentered(center!);
+  const classNames = checkClassNames(className!);
+  const classes = [direction, justifyContent, centered, classNames].join(" ");
   return classes;
 }

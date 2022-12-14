@@ -11,8 +11,7 @@ function SiteLayout(props: ISiteLayout) {
     <>
       <SiteHeader />
       <SiteSidebar />
-      <SiteMain />
-      <main>{children}</main>
+      <SiteMain>{children}</SiteMain>
       <SiteFooter />
     </>
   );

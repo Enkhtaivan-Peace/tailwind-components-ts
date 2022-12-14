@@ -1,7 +1,9 @@
+import { IChildren } from "components/ui/_uiInterfaces";
 import React from "react";
-
-function SiteMain() {
-  return <div>SiteMain</div>;
+interface ISiteMain extends IChildren {}
+function SiteMain(props: ISiteMain) {
+  const { children } = props;
+  return <main>{children}</main>;
 }
 
 export default SiteMain;

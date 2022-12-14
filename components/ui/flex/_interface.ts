@@ -8,4 +8,10 @@ export interface IFlex extends IChildren {
   gap?: number;
   between?: boolean;
   className?: string;
+  center?: ICenterObj;
+}
+
+export interface ICenterObj {
+  x?: boolean;
+  y?: boolean;
 }

@@ -1,7 +1,7 @@
 import React from "react";
 
 function SiteFooter() {
-  return <div>SiteFooter</div>;
+  return <footer>SiteFooter</footer>;
 }
 
 export default SiteFooter;
