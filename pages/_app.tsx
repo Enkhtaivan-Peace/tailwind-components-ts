@@ -8,19 +8,27 @@ import { useRouter } from "next/router";
 import { appWithTranslation } from "next-i18next";
 import { IntlProvider } from "react-intl";
 import "../styles/globals.scss";
+import useUrl from "utils/useUrl";
+import SiteLayout from "components/layouts/site/siteLayout";
 
 function MyApp({ Component, pageProps }: AppProps) {
   const activeChainId = ChainId.Goerli;
-  const { locale } = useRouter() as any;
-  // console.log('locale"', locale);
+  const { isAdminUrl } = useUrl();
+  const isAdminSite = isAdminUrl();
 
   return (
     <ThirdwebProvider desiredChainId={activeChainId}>
       <Provider store={store}>
         <SessionProvider session={pageProps.session} refetchInterval={5 * 60}>
-          <Layout>
-            <Component {...pageProps} />
-          </Layout>
+          {isAdminSite ? (
+            <Layout>
+              <Component {...pageProps} />
+            </Layout>
+          ) : (
+            <SiteLayout>
+              <Component {...pageProps} />
+            </SiteLayout>
+          )}
         </SessionProvider>
       </Provider>
     </ThirdwebProvider>

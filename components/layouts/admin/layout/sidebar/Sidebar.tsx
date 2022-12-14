@@ -7,7 +7,7 @@ import { ISidebar } from "./_interface";
 const menuItems: Array<IMenuItem> = [
   {
     text: "Admin Home",
-    href: "/_admin/adminLandingPage",
+    href: "/_admin",
   },
   {
     text: "Typography",

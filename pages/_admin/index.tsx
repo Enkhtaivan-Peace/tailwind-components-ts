@@ -8,7 +8,7 @@ const AdminLandingPage: NextPage = () => {
         title={"landing admin page"}
         meta={{ name: "description", content: "desc" }}
       />
-      landing admin page
+      Admin landing page
     </>
   );
 };
