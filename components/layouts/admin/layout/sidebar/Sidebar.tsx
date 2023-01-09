@@ -61,6 +61,18 @@ const menuItems: Array<IMenuItem> = [
     text: "SkeletonLoader",
     href: "/_admin/skeletonLoaderPage",
   },
+  {
+    text: "Optimization",
+    href: "/_admin/optimizationPage",
+  },
+  {
+    text: "Factory",
+    href: "/_admin/factoryPage",
+  },
+  {
+    text: "Window",
+    href: "/_admin/windowPage",
+  },
 ];
 
 function Sidebar(props: ISidebar): JSX.Element {

@@ -12,13 +12,14 @@ function checkClassNames(classNames: string): string {
 }
 
 function checkCentered(centerObj: ICenterObj): string | void {
-  const { x, y } = centerObj;
-  if (x && y) {
-    return "items-center justify-center";
-  } else if (y) {
-    return "items-center";
-  } else if (x) {
-    return "justify-center";
+  if (centerObj) {
+    if (centerObj.x && centerObj.y) {
+      return "items-center justify-center";
+    } else if (centerObj.y) {
+      return "items-center";
+    } else if (centerObj.x) {
+      return "justify-center";
+    }
   }
   return;
 }
