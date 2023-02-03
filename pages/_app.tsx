@@ -4,11 +4,9 @@ import { SessionProvider } from "next-auth/react";
 import { ChainId, ThirdwebProvider } from "@thirdweb-dev/react";
 import Layout from "components/layouts/admin/layout/Layout";
 import { store } from "../redux/store";
-import { useRouter } from "next/router";
 import { appWithTranslation } from "next-i18next";
-import { IntlProvider } from "react-intl";
 import "../styles/globals.scss";
-import useUrl from "utils/useUrl";
+import useUrl from "common/url/useUrl";
 import SiteLayout from "components/layouts/site/siteLayout";
 
 function MyApp({ Component, pageProps }: AppProps) {

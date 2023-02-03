@@ -34,6 +34,10 @@ const menuItems: Array<IMenuItem> = [
     href: "/_admin/loaderPage",
   },
   {
+    text: "Forms",
+    href: "/_admin/formPage",
+  },
+  {
     text: "formElements",
     href: "/_admin/formElementsPage",
   },
@@ -70,8 +74,12 @@ const menuItems: Array<IMenuItem> = [
     href: "/_admin/factoryPage",
   },
   {
-    text: "Window",
+    text: "Dom Element position",
     href: "/_admin/windowPage",
+  },
+  {
+    text: "Scrolling effects",
+    href: "/_admin/scrollingEffectsPage",
   },
 ];
 
