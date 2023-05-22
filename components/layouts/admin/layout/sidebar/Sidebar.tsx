@@ -81,6 +81,18 @@ const menuItems: Array<IMenuItem> = [
     text: "Scrolling effects",
     href: "/_admin/scrollingEffectsPage",
   },
+  {
+    text: "Framer scrolling",
+    href: "/_admin/framerScroll",
+  },
+  {
+    text: "Framer Sliders",
+    href: "/_admin/sliderPage",
+  },
+  {
+    text: "List",
+    href: "/_admin/listPage",
+  },
 ];
 
 function Sidebar(props: ISidebar): JSX.Element {

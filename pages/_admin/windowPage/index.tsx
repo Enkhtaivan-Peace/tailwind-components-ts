@@ -40,7 +40,7 @@ const WindowPage:NextPage = () => {
         console.log( 'clientX',e.clientX) // mouse - ийн дарагдсан цэг нь viewport - ийн өргөнтэй хэвтээ тэнхлэгээр шууд харцуулсан байршил 
         console.log( 'clientY',e.clientY) // mouse - ийн дарагдсан цэг нь viewport - ийн өндөртэй босоо тэнхлэгээр шууд харцуулсан байршил 
 
-        setPositionOffset( (prev: any) => ( { ...prev, offsetHeight, offsetLeft, offsetTop, offsetWidth  } ))
+        setPositionOffset( (prev: any) => ( { ...prev, offsetHeight, offsetLeft, offsetTop, offsetWidth,elementName  } ))
     }
 
    
@@ -50,8 +50,6 @@ const WindowPage:NextPage = () => {
         setPageXY(( prev: any ) => ( { ...prev, pageX: e.pageX, pageY: e.pageY} ))
         setScreenXY(( prev : any ) => ( { ...prev, screenX: e.screenX, screenY: e.screenY } ))
     }
-
-    
 
     const debouncedMouseMove = debounce(mouseMove, 1000)
     document.addEventListener('mousemove', debouncedMouseMove )

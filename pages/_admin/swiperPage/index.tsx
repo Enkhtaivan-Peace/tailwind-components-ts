@@ -1,4 +1,4 @@
-import Slider from "components/material/slider/Slider";
+import Slider from "components/material/swiper/SwiperSlider";
 import Flex from "components/ui/flex/Flex";
 import { Title } from "components/ui/typography/Typography";
 import { NextPage } from "next";

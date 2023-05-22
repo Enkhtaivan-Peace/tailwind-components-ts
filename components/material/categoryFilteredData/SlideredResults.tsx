@@ -1,7 +1,7 @@
 import React from "react";
 import { useAppSelector } from "redux/hooks";
 import { selectProductStore } from "redux/products/productSlice";
-import Slider from "../slider/Slider";
+import Slider from "../swiper/SwiperSlider";
 
 function SlideredResults(): JSX.Element {
   const { products } = useAppSelector(selectProductStore);

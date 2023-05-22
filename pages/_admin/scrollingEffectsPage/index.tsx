@@ -1,14 +1,11 @@
-import { log } from 'console';
-import { motion, useScroll } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { NextPage } from 'next'
 import React, { useState,useRef } from 'react'
-import { ClimbingBoxLoader } from 'react-spinners';
 const ScrollingEffectsPage : NextPage = () => {
     const containerRef = useRef() as React.MutableRefObject<HTMLDivElement>;
     const framerScrollRef = useRef() as React.MutableRefObject<HTMLDivElement>;
     const [ scrollXY, setScrollXY ] = useState<any>({ scrollX: null, scrollY: null })
     const [ framerScrollY, setFramerScrollY ] = useState<number>(0)
-    const { scrollYprogress } = useScroll() as any
     const handleScroll = ( e:React.UIEvent<HTMLElement> ) => {
         const scrollY = e.currentTarget?.scrollTop
         const scrollX = e.currentTarget?.scrollLeft
@@ -39,7 +36,7 @@ const ScrollingEffectsPage : NextPage = () => {
             <div className=' h-20 bg-yellow-200'>5</div>
             <div className=' h-20 bg-yellow-200'>6</div>
         </div>
-        <button onClick={handleScrollIntoView} className=" bg-green-300 p-4 m-2">scroll into view me</button>
+       q
 
         <motion.div className='progress-bar' style={{ width: `${framerScrollY}%` }} />
         { framerScrollY }

@@ -1,9 +1,13 @@
 // static images
 export const Images = {
-  apple: require("../assets/images/apple.jpg"),
-  apple2: require("../assets/images/apple_1.png"),
-  cherry: require("../assets/images/bb.jpg"),
-  cherry2: require("../assets/images/cc.jpg"),
+  image1: require("../assets/images/1.jpg"),
+  image2: require("../assets/images/2.jpg"),
+  image3: require("../assets/images/3.jpg"),
+  image4: require("../assets/images/4.jpg"),
+  image5: require("../assets/images/5.jpg"),
+  image6: require("../assets/images/6.jpg"),
+  image7: require("../assets/images/7.jpg"),
+  image8: require("../assets/images/8.jpg"),
 };
 
 export const sliderImages = [
