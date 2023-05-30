@@ -25,6 +25,7 @@
     "react-loading-skeleton": "^3.1.0",
     "react-redux": "^8.0.5",
     "react-spinners": "^0.13.6",
+    "socket.io-client": "^4.6.1",
     "swiper": "^8.4.4",
     "usehooks-ts": "^2.9.1"
   },

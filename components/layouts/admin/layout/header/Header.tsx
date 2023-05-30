@@ -12,12 +12,12 @@ import IconButton from "components/ui/button/IconButton";
 import { AiOutlineLogout } from "react-icons/ai";
 import { Title } from "components/ui/typography/Typography";
 import Flex from "components/ui/flex/Flex";
+import Link from "next/link";
 function Header(props: IHeader): JSX.Element {
   const dispatch = useAppDispatch();
   const handleClick = () => {
     dispatch(toggleSidebar({}));
   };
-
   const { data: session } = useSession();
 
   return (
@@ -26,6 +26,7 @@ function Header(props: IHeader): JSX.Element {
         <Icon />
       </Flex>
       <Hamburger onClick={handleClick} />
+      <Link href={"/_admin/socketPage"}>Socket</Link>
       {session?.user && (
         <Flex gap={10}>
           <Title xs text={`сайн байна уу? ${session.user.name}`} />
